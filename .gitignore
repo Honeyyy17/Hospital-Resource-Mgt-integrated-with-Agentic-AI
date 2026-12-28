@@ -1,0 +1,64 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+node_modules/
+apps/web/dist/
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+coverage/
+htmlcov/
+
+# Datasets
+dataset/
+datasets/
+data/
+*.csv
+*.h5
+*.pkl
+*.pickle
+*.joblib
+
+# Models
+*.pt
+*.pth
+*.keras
+*.onnx
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
